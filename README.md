@@ -1,8 +1,9 @@
 # 💫 About Me:
-I am a Flutter Developer with 1+ year of hands-on experience in building, maintaining, and optimizing mobile applications. I have worked on multiple production-level, daily-use applications, focusing on performance, usability, and clean architecture.
-My experience includes developing applications such as daily event and task management systems, a Bible application, and urban service platforms. I am involved in the complete development lifecycle—from UI implementation and state management to API integration and release support.
-In addition to Flutter, I have experience working with native Android code when required. I have handled OS-level and performance-related issues, including slow app behavior, lifecycle problems, and platform-specific bugs. This has given me a strong understanding of how Flutter interacts with native layers and system resources.
-I am passionate about writing maintainable code, improving app performance, and continuously learning better development practices. I enjoy solving real-world problems through scalable and user-centric mobile applications.
+👨‍💻 Flutter Developer | 1+ Year Experience
+I am a Flutter Developer with 1+ year of hands-on experience building and optimizing production-level, daily-use mobile applications. My work focuses on performance, clean architecture, and user-friendly design.
+📱 I have developed applications such as task & event management systems, a Bible app, and urban service platforms, contributing across the full development lifecycle—from UI and state management to API integration and release support.
+⚙️ I also work with native Android code when needed, handling OS-level and performance issues like slow app behavior, lifecycle challenges, and platform-specific bugs. This gives me a solid understanding of Flutter–native integration.
+🚀 I am passionate about writing maintainable code, improving app performance, and continuously learning to build scalable, real-world mobile solutions.
 
 
 ## 🌐 Socials:
